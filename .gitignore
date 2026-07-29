@@ -1,0 +1,15 @@
+# python
+backend/venv/
+backend/__pycache__/
+backend/uploads/
+__pycache__/
+*.pyc
+
+# audio files - too big for git, seed locally
+*.mp3
+
+# model cache
+.cache/
+
+# misc
+.DS_Store
