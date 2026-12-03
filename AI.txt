@@ -1,0 +1,45 @@
+AI Usage - Music Matcher (Final Web Project)
+Trevor Dunn (solo)
+
+APPROXIMATE PERCENTAGE OF AI-GENERATED CODE: ~75%
+
+WHAT AI WAS USED TO ACHIEVE
+
+Original version (backend, through the check-in):
+- Used AI chat assistants to help set up the MERT music model (m-a-p/MERT-v1-95M)
+  with Hugging Face Transformers and generate audio embeddings.
+- Used AI to help write the audio feature extraction with librosa
+  (tempo, chroma/pitch content, onset density).
+- Used AI to help debug errors while building the FastAPI backend and the
+  seed script that creates the reference fingerprints (producers.json).
+
+Final milestone (frontend redesign, since the check-in):
+- Used Claude to generate most of the new frontend code (page.tsx and
+  page.module.css), based on my check-in feedback asking for more
+  interactive elements and a better UI. This included:
+    - Drag-and-drop upload with file type/size validation
+    - Upload progress and step indicator (Uploading -> Analyzing -> Results)
+    - Clear error messages with "Try again" / "Start over" buttons
+    - Waveform audio player (wavesurfer.js)
+    - "Your track" panel showing BPM, dominant note, and an interactive pitch chart
+    - Expandable, animated match cards showing per-reference-beat scores
+    - Fix for negative similarity scores showing as negative percentages
+    - "How does this work?" section, mobile layout, keyboard focus states,
+      and reduced-motion support
+- Used Claude to update the backend (main.py) to return the track features
+  and per-beat scores it already calculated, save uploads under random names,
+  delete uploads after analysis, and return clear errors for bad files.
+- Used Claude to help me with Git (committing and pushing) and to research
+  deployment options.
+
+MY ROLE
+- Came up with the project idea and chose the artists and reference tracks.
+- Decided what to build based on the grader's check-in feedback.
+- Installed and integrated the new code with my existing backend and ran
+  the full app locally.
+- Tested the app with real songs and checked every feature worked.
+- Debugged setup issues (dependencies, terminal, Git).
+- Researched hosting; the backend's ML model needs ~2 GB of memory, which
+  free hosting doesn't support, so with my TA's approval the demo video
+  runs locally.
+- Recorded and narrated the demo video.
